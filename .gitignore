@@ -1,0 +1,3 @@
+.claude/
+*.pem
+k8s-demo/headlamp-token.txt
